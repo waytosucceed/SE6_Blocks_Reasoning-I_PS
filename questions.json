@@ -1,0 +1,148 @@
+{
+  "heading": "SE6_Blocks Reasoning I",
+  "topics": [
+    {
+      "heading": "Blocks Reasoning I",
+      "questions": [
+
+ 
+  {
+    "questionNo": 1,
+    "question": "Four friends Liam, Noah, Ethan, and Caleb are part of a group.<br><br>One of them is a cricket player who studies Chemistry and Biology.<br>Liam and Noah play football and both study Mathematics.<br>Caleb is a boxer and studies Mathematics and Accounts.<br>One of the football players also studies Physics.<br>How many different games and subjects are there in total?",
+    "options": [
+      { "text": "1 game, 4 subjects" },
+      { "text": "2 games, 3 subjects" },
+      { "text": "3 games, 4 subjects" },
+      { "text": "3 games, 5 subjects" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "Six family members A, B, C, D, E, and F have different professions:<br>Doctor, Lawyer, Teacher, Engineer, Nurse, Manager<br><br>Each stays at home on a different day from Monday to Saturday.<br><br>Given:<br>The Lawyer stays at home on Thursday<br>C stays at home on Tuesday<br>A is a Doctor and does not stay at home on Wednesday or Saturday<br>D is neither Doctor nor Teacher and stays at home on Friday<br>B is an Engineer and E is a Manager<br>Who stays at home on Saturday?",
+    "options": [
+      { "text": "B" },
+      { "text": "E" },
+      { "text": "B or E" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Six students Lucas, Mason, Oliver, Noah, Liam, and Henry are studying different subjects: Literature, Ancient History, Ethics, Astronomy, Data Science, and Algebra.<br><br>Two students live in a hostel, two as paying guests (PG), and two at home.<br>Oliver studies Ethics and does not stay as a PG.<br>Students studying Data Science and Ancient History do not stay as PG.<br>Noah studies Algebra and Liam studies Astronomy.<br>Henry and Liam stay in the hostel.<br>Noah stays as a PG and Mason stays at home.<br>Which of the following subject–residence combinations is incorrect?",
+    "options": [
+      { "text": "Literature – Hostel" },
+      { "text": "Algebra – PG" },
+      { "text": "Ethics – Home" },
+      { "text": "Astronomy – Hostel" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Four students Ethan, Jacob, Logan, and Caleb study in a school.<br><br>Three live far from school, one lives near.<br>Two are in Class IV, one in Class V, one in Class VI.<br>Ethan lives far and is good only in Mathematics.<br>Jacob lives near and is weak only in Mathematics.<br>Ethan, Jacob, and Logan are not in Class VI.<br>The student who is good in all subjects studies in Class V.<br>Who is weak in all subjects?",
+    "options": [
+      { "text": "Ethan" },
+      { "text": "Jacob" },
+      { "text": "Logan" },
+      { "text": "Caleb" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "Five people Daniel, Victor, Samuel, Oliver, and Grace were travelling in a car.<br><br>There are two females.<br>Three people know driving; only one is female.<br>There is one married couple, and only the wife can drive.<br>Daniel is brother of Oliver.<br>Victor is wife of Oliver and drove at the beginning.<br>Grace drove at the end.<br>Who is the other female in the group?",
+    "options": [
+      { "text": "Grace" },
+      { "text": "Victor" },
+      { "text": "Samuel" },
+      { "text": "Oliver" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Six friends — Leo, Max, Noah, Ryan, Oscar, and Felix — each play a different game:<br>Table Tennis, Basketball, Cricket, Tennis, Football, Rugby<br><br>Each owns a different car color:<br>Yellow, Green, Black, White, Blue, Red<br><br>Ryan plays Rugby and owns a yellow car<br>Noah does not play Tennis or Football and does not own blue or yellow<br>Oscar owns a white car and plays Table Tennis<br>Max owns a red car and does not play Tennis<br>Leo plays Cricket and owns a black car<br>Who plays Basketball?",
+    "options": [
+      { "text": "Leo" },
+      { "text": "Max" },
+      { "text": "Noah" },
+      { "text": "Felix" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Five friends Aaron, Blake, Connor, Dylan, and Ethan each own a different garage (A–E) and different car colors:<br>Red, Yellow, White, Black, Blue<br><br>Blake owns a red car and not garage D or E<br>Connor owns a yellow car and garage C<br>Ethan owns garage A and does not have a black or white car<br>Which of the following combinations is correct?",
+    "options": [
+      { "text": "Blue – C" },
+      { "text": "White – D" },
+      { "text": "Red – B" },
+      { "text": "None of these" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "There are five friends: Liam, Noah, Oliver, Mason, and Lucas.<br><br>Liam is shorter than Noah but taller than Lucas.<br>Oliver is the tallest.<br>Mason is slightly shorter than Noah but slightly taller than Liam.<br>Who is taller than Mason but shorter than Oliver?",
+    "options": [
+      { "text": "Noah" },
+      { "text": "Liam" },
+      { "text": "Lucas" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Five friends are: Ava, Mia, Zoe, Lily, and Emma.<br><br>Ava is second tallest but younger than Zoe.<br>Mia is taller than Lily but younger than her.<br>Zoe and Lily are of the same age, but Zoe is taller.<br>Emma is taller than Mia and older than Zoe.<br>In descending order of age, who is fourth?",
+    "options": [
+      { "text": "Lily" },
+      { "text": "Ava or Mia" },
+      { "text": "Lily or Zoe" },
+      { "text": "Mia" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Six shows: Orion, Blaze, Nova, Titan, Vega, Phoenix are scheduled from Monday to Saturday.<br><br>Orion is scheduled one day before Vega<br>Nova is not on Tuesday<br>Blaze is immediately after Phoenix<br>Titan is on Friday<br>Vega is not on Saturday<br>Which show comes immediately after Blaze?",
+    "options": [
+      { "text": "Orion" },
+      { "text": "Nova" },
+      { "text": "Titan" },
+      { "text": "Orion or Titan" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "Five teachers A, B, C, D, E teach subjects:<br><br>A & B → English, History<br>B & C → History, Geography<br>D & A → Mathematics, English<br>E & B → Science, French<br>Who teaches less than two subjects?",
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "None" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "Five family members Ethan, Daniel, Olivia, Sophia, and Ryan celebrate birthdays from January to May, each in a different month.<br><br>Each likes a different item: cakes, chocolates, ice cream, dry fruits, pastries<br><br>The person who likes pastries is born in the middle month<br>Sophia does not like ice cream but gives chocolates to Ethan in February<br>Ryan, who likes cakes, is born immediately after Olivia<br>Olivia does not like dry fruits or ice cream<br>What does Sophia like?",
+    "options": [
+      { "text": "Cakes" },
+      { "text": "Dry fruits" },
+      { "text": "Ice cream" },
+      { "text": "Chocolates" }
+    ],
+    "answer": 1
+  }
+
+]
+
+
+
+    }
+  ]
+}
